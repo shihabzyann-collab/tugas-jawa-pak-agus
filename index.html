@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pitutur Luhur - Geguritan & Makna</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .font-serif-custom {
+      font-family: 'Playfair Display', serif;
+    }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col justify-between selection:bg-emerald-500 selection:text-white relative">
+
+  <!-- Watermark Melayang (Pojok Kanan Bawah) -->
+  <div class="fixed bottom-4 right-4 z-50 bg-slate-800/80 backdrop-blur-md border border-slate-700/60 text-slate-400 text-xs px-3 py-1.5 rounded-full shadow-lg pointer-events-none select-none tracking-wider uppercase">
+    wm: <span class="text-emerald-400 font-semibold">shihab izyan mahdi</span>
+  </div>
+
+  <!-- Header / Hero Section -->
+  <header class="py-12 px-6 text-center border-b border-slate-800 bg-slate-900/50 backdrop-blur-md sticky top-0 z-40">
+    <div class="max-w-4xl mx-auto">
+      <span class="text-xs uppercase tracking-widest text-emerald-400 font-semibold bg-emerald-950/80 border border-emerald-800/50 px-3 py-1 rounded-full">Pitutur Jawa</span>
+      <h1 class="text-3xl md:text-5xl font-bold font-serif-custom text-white mt-4">Piwulang Luhur ing Geguritan</h1>
+      <p class="text-slate-400 mt-2 text-sm md:text-base">Pedoman luhur babagan ilmu, harga diri, lan tata krama ing sajroning urip.</p>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 py-12 space-y-16 flex-grow">
+
+    <!-- Pemutar Audio dengan Tombol Pilih File MP3 -->
+    <section class="bg-slate-800/60 border border-slate-700/60 rounded-2xl p-6 shadow-xl max-w-2xl mx-auto space-y-4">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="text-3xl">🎧</span>
+          <div>
+            <h3 class="text-sm font-semibold text-emerald-400">Pemutar Musik MP3</h3>
+            <p id="audioStatus" class="text-xs text-slate-400">Pilih file lagu dari perangkat Anda</p>
+          </div>
+        </div>
+
+        <!-- Tombol Input Pilih File MP3 -->
+        <input type="file" id="audioFileInput" accept="audio/*" class="text-xs text-slate-400 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-emerald-500 file:text-slate-900 hover:file:bg-emerald-400 cursor-pointer">
+      </div>
+
+      <!-- Pemutar Audio (Otomatis Aktif Setelah File Dipilih) -->
+      <div class="pt-2 border-t border-slate-700/50">
+        <audio id="audioPlayer" controls loop class="w-full h-10 rounded-lg">
+          Browser kamu tidak mendukung pemutar audio.
+        </audio>
+      </div>
+    </section>
+
+    <!-- Section Bait 1 -->
+    <section class="grid md:grid-cols-2 gap-8 items-stretch">
+      <!-- Teks Puisi Bait 1 -->
+      <div class="bg-slate-800/60 border border-slate-700/60 rounded-2xl p-8 flex flex-col justify-center relative overflow-hidden shadow-xl">
+        <div class="absolute -top-10 -left-10 w-32 h-32 bg-emerald-500/10 rounded-full blur-2xl"></div>
+        <span class="text-emerald-400 text-sm font-semibold tracking-wider uppercase mb-2">Bait 1</span>
+        <blockquote class="font-serif-custom text-xl md:text-2xl text-emerald-100 italic space-y-3 leading-relaxed">
+          <p>Sekar melati ganda wangi,</p>
+          <p>nuntun pikir tansah pinter lan resik.</p>
+          <p>Sugih ngilmu bakal mulya,</p>
+          <p>ajining diri dumunung ing lathi.</p>
+        </blockquote>
+      </div>
+
+      <!-- Makna Bait 1 -->
+      <div class="bg-slate-800/30 border border-slate-800 rounded-2xl p-8 flex flex-col justify-center space-y-4">
+        <h2 class="text-xl font-bold text-white flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          Makna Bait 1: Ilmu & Lisan
+        </h2>
+        <ul class="space-y-3 text-slate-300 text-sm md:text-base leading-relaxed">
+          <li class="flex items-start gap-3">
+            <span class="text-emerald-400 font-bold">✦</span>
+            <span><strong>Ilmu & Ati Resik:</strong> Menuntut ilmu dan memiliki pikiran jernih ibarat Bunga Melati yang selalu memberikan keharuman.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-emerald-400 font-bold">✦</span>
+            <span><strong>Kemuliaan:</strong> Orang yang kaya akan ilmu pengetahuan hidupnya akan dimuliakan.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-emerald-400 font-bold">✦</span>
+            <span><strong>Ajining Diri:</strong> Kehormatan dan harga diri seseorang sangat ditentukan oleh ucapan dan cara menjaga lisannya.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Section Bait 2 -->
+    <section class="grid md:grid-cols-2 gap-8 items-stretch">
+      <!-- Makna Bait 2 -->
+      <div class="order-2 md:order-1 bg-slate-800/30 border border-slate-800 rounded-2xl p-8 flex flex-col justify-center space-y-4">
+        <h2 class="text-xl font-bold text-white flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-teal-400"></span>
+          Makna Bait 2: Sikap Hidup & Morality
+        </h2>
+        <ul class="space-y-3 text-slate-300 text-sm md:text-base leading-relaxed">
+          <li class="flex items-start gap-3">
+            <span class="text-teal-400 font-bold">✦</span>
+            <span><strong>Hemat & Teliti:</strong> Sikap hemat (<em>gemi</em>) dan berhati-hati (<em>nastiti</em>) membawa pada kehidupan yang sejahtera (<em>mukti</em>).</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-teal-400 font-bold">✦</span>
+            <span><strong>Mawas Diri:</strong> Hindari sikap nekat atau berani tanpa perhitungan (<em>sura tanpa bara</em>).</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-teal-400 font-bold">✦</span>
+            <span><strong>Tata Krama:</strong> Sopan santun dan etika harus dijadikan pedoman utama dalam berinteraksi sosial.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Teks Puisi Bait 2 -->
+      <div class="order-1 md:order-2 bg-slate-800/60 border border-slate-700/60 rounded-2xl p-8 flex flex-col justify-center relative overflow-hidden shadow-xl">
+        <div class="absolute -bottom-10 -right-10 w-32 h-32 bg-teal-500/10 rounded-full blur-2xl"></div>
+        <span class="text-teal-400 text-sm font-semibold tracking-wider uppercase mb-2">Bait 2</span>
+        <blockquote class="font-serif-custom text-xl md:text-2xl text-teal-100 italic space-y-3 leading-relaxed">
+          <p>Tansah gemi uga nastiti,</p>
+          <p>tembe muri urip bakal mukti.</p>
+          <p>Aja sura tanpa bara,</p>
+          <p>subasita lan tata krama dadi garan.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Ringkasan Inti Pedoman -->
+    <section class="bg-gradient-to-r from-emerald-950/40 via-slate-800/50 to-teal-950/40 border border-slate-700/50 rounded-2xl p-8 text-center space-y-6">
+      <h3 class="text-2xl font-serif-custom text-white">Inti Pitutur</h3>
+      <div class="grid md:grid-cols-3 gap-6 text-left">
+        <div class="bg-slate-900/60 p-5 rounded-xl border border-slate-800">
+          <h4 class="text-emerald-400 font-semibold mb-2">1. Jaga Lisan</h4>
+          <p class="text-xs text-slate-400">Kehormatan utama terletak pada kata-kata yang diucapkan.</p>
+        </div>
+        <div class="bg-slate-900/60 p-5 rounded-xl border border-slate-800">
+          <h4 class="text-teal-400 font-semibold mb-2">2. Cermat & Bijak</h4>
+          <p class="text-xs text-slate-400">Gemi, nastiti, dan hindari nekat tanpa persiapan.</p>
+        </div>
+        <div class="bg-slate-900/60 p-5 rounded-xl border border-slate-800">
+          <h4 class="text-cyan-400 font-semibold mb-2">3. Subasita</h4>
+          <p class="text-xs text-slate-400">Jadikan tata krama sebagai pedoman utama melangkah.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-6 border-t border-slate-800 text-center text-slate-500 text-xs">
+    <p>&copy; Pitutur Luhur Geguritan Jawa. Created by <span class="text-slate-300 font-semibold">shihab izyan mahdi</span>.</p>
+  </footer>
+
+  <!-- Script Penanganan File Upload & Volume Boost -->
+  <script>
+    const fileInput = document.getElementById('audioFileInput');
+    const audio = document.getElementById('audioPlayer');
+    const statusText = document.getElementById('audioStatus');
+
+    let audioCtx, gainNode, source;
+
+    // Menangani File yang Dipilih oleh User
+    fileInput.addEventListener('change', function(e) {
+      const file = e.target.files[0];
+      if (file) {
+        const fileURL = URL.createObjectURL(file);
+        audio.src = fileURL;
+        statusText.innerText = 'File dimuat: ' + file.name;
+        statusText.classList.add('text-emerald-400');
+
+        // Otomatis Play setelah file dimasukkan
+        audio.play();
+      }
+    });
+
+    // Mengatur Amplifikasi Volume (Gain Booster 200%)
+    audio.addEventListener('play', function() {
+      if (!audioCtx) {
+        try {
+          const AudioContext = window.AudioContext || window.webkitAudioContext;
+          audioCtx = new AudioContext();
+          source = audioCtx.createMediaElementSource(audio);
+          gainNode = audioCtx.createGain();
+          gainNode.gain.value = 2.0; // Boost volume 2x lipat
+          source.connect(gainNode);
+          gainNode.connect(audioCtx.destination);
+        } catch (e) {
+          console.log("AudioContext tidak didukung.");
+        }
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+    });
+  </script>
+
+</body>
+</html>
